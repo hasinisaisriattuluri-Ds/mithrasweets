@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Static single-page site: no server functions, database, sign-in or payments. Why: the owner wants a front end that can be hosted for free.
+- Page content (products, collections, contact details) lives in `src/lib/site-data.ts`; sections live in `src/components/site/`. Why: one place to swap demo content for a real shop.
+- Photos are CDN asset pointers in `src/assets/*.asset.json`, never binaries in the repo.

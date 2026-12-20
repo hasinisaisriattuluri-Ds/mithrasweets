@@ -1,24 +1,7 @@
-import about from "@/assets/about.webp.asset.json";
-import andhra from "@/assets/andhra.webp.asset.json";
-import badusha from "@/assets/badusha.webp.asset.json";
-import bobbatlu from "@/assets/bobbatlu.webp.asset.json";
-import desserts from "@/assets/desserts.webp.asset.json";
-import festival from "@/assets/festival.webp.asset.json";
-import gulabJamun from "@/assets/gulab-jamun.webp.asset.json";
-import hamper from "@/assets/hamper.webp.asset.json";
-import hero from "@/assets/hero.webp.asset.json";
-import interior from "@/assets/interior.webp.asset.json";
-import kajuKatli from "@/assets/kaju-katli.webp.asset.json";
-import motichoorLaddu from "@/assets/motichoor-laddu.webp.asset.json";
-import mysorePak from "@/assets/mysore-pak.webp.asset.json";
-import pootharekulu from "@/assets/pootharekulu.webp.asset.json";
-import preparation from "@/assets/preparation.webp.asset.json";
-import rasmalai from "@/assets/rasmalai.webp.asset.json";
-import wedding from "@/assets/wedding.webp.asset.json";
-
+/** Photos are local files in public/images, so they ship with every build and host. */
 export const images = {
-  hero: hero.url,
-  about: about.url,
+  hero: "/images/hero.webp",
+  about: "/images/about.webp",
 };
 
 /**
@@ -66,56 +49,56 @@ export const products: Product[] = [
     pricePerKg: 650,
     description: "Silky cashew fudge cut into diamonds and finished with delicate silver leaf.",
     tag: "Bestseller",
-    image: kajuKatli.url,
+    image: "/images/kaju-katli.webp",
   },
   {
     name: "Gulab Jamun",
     pricePerKg: 300,
     description: "Soft khoya dumplings soaked in warm, rose-scented sugar syrup.",
     tag: "Classic",
-    image: gulabJamun.url,
+    image: "/images/gulab-jamun.webp",
   },
   {
     name: "Mysore Pak",
     pricePerKg: 450,
     description: "Melt-in-the-mouth gram flour fudge, slow-cooked with generous ghee.",
     tag: "South Indian",
-    image: mysorePak.url,
+    image: "/images/mysore-pak.webp",
   },
   {
     name: "Motichoor Laddu",
     pricePerKg: 400,
     description: "Tiny saffron-hued boondi pearls shaped into festive, fragrant laddus.",
     tag: "Festive",
-    image: motichoorLaddu.url,
+    image: "/images/motichoor-laddu.webp",
   },
   {
     name: "Badusha",
     pricePerKg: 350,
     description: "Flaky, layered pastry rounds glazed in a light cardamom syrup.",
     tag: "Traditional",
-    image: badusha.url,
+    image: "/images/badusha.webp",
   },
   {
     name: "Rasmalai",
     pricePerKg: 500,
     description: "Pillowy paneer discs resting in chilled saffron and pistachio milk.",
     tag: "Chilled",
-    image: rasmalai.url,
+    image: "/images/rasmalai.webp",
   },
   {
     name: "Pootharekulu",
     pricePerKg: 600,
     description: "Andhra's famous paper sweet: wafer-thin rice sheets with jaggery and ghee.",
     tag: "Andhra Special",
-    image: pootharekulu.url,
+    image: "/images/pootharekulu.webp",
   },
   {
     name: "Bobbatlu",
     pricePerKg: 300,
     description: "Soft sweet flatbreads filled with chana dal and jaggery, roasted in ghee.",
     tag: "Homestyle",
-    image: bobbatlu.url,
+    image: "/images/bobbatlu.webp",
   },
 ];
 
@@ -124,25 +107,25 @@ export const specialCollections = [
     title: "Festival Special Sweets",
     description:
       "Diwali, Sankranti, Ugadi and Raksha Bandhan assortments, made in fresh batches for the season.",
-    image: festival.url,
+    image: "/images/festival.webp",
   },
   {
     title: "Wedding Sweet Boxes",
     description:
       "Elegant boxes for invitations, return gifts and the big day, packed to order in any quantity.",
-    image: wedding.url,
+    image: "/images/wedding.webp",
   },
   {
     title: "Gift Hampers",
     description:
       "Curated hampers of sweets, dry fruits and savouries for family, clients and colleagues.",
-    image: hamper.url,
+    image: "/images/hamper.webp",
   },
   {
     title: "Traditional Andhra Sweets",
     description:
       "Ariselu, sunnundalu, kaja and pootharekulu prepared the way our grandmothers made them.",
-    image: andhra.url,
+    image: "/images/andhra.webp",
   },
 ];
 
@@ -150,49 +133,49 @@ export const gallery = [
   {
     label: "Indian sweets",
     alt: "Kaju katli diamonds with silver leaf",
-    image: kajuKatli.url,
+    image: "/images/kaju-katli.webp",
     span: "wide",
   },
   {
     label: "Sweet preparation",
     alt: "Jalebi frying in a kadai of hot ghee",
-    image: preparation.url,
+    image: "/images/preparation.webp",
     span: "tall",
   },
   {
     label: "Festive gift boxes",
     alt: "Maroon and gold wedding sweet boxes",
-    image: wedding.url,
+    image: "/images/wedding.webp",
     span: "normal",
   },
   {
     label: "Traditional Indian desserts",
     alt: "Bowls of kheer, halwa and jalebi seen from above",
-    image: desserts.url,
+    image: "/images/desserts.webp",
     span: "normal",
   },
   {
     label: "Sweet shop interiors",
     alt: "Glass counters filled with trays of sweets",
-    image: interior.url,
+    image: "/images/interior.webp",
     span: "wide",
   },
   {
     label: "Festive gift boxes",
     alt: "Gift hamper with sweets and dry fruits",
-    image: hamper.url,
+    image: "/images/hamper.webp",
     span: "normal",
   },
   {
     label: "Indian sweets",
     alt: "Festive thali of assorted sweets with diyas",
-    image: festival.url,
+    image: "/images/festival.webp",
     span: "normal",
   },
   {
     label: "Sweet preparation",
     alt: "Hands shaping fresh laddus over a brass tray",
-    image: about.url,
+    image: "/images/about.webp",
     span: "wide",
   },
 ] as const;
